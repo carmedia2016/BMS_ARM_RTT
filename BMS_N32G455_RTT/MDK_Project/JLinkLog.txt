@@ -1,0 +1,79 @@
+T1898 000:158.697   SEGGER J-Link V7.60e Log File
+T1898 000:158.908   DLL Compiled: Jan 20 2022 11:10:55
+T1898 000:158.914   Logging started @ 2022-03-25 03:18
+T1898 000:158.920 - 158.923ms
+T1898 000:158.934 JLINK_SetWarnOutHandler(...)
+T1898 000:158.942 - 0.010ms
+T1898 000:158.951 JLINK_OpenEx(...)
+T1898 000:161.057   Firmware: J-Link EDU Mini V1 compiled Dec  7 2021 08:38:51
+T1898 000:161.798   Firmware: J-Link EDU Mini V1 compiled Dec  7 2021 08:38:51
+T1898 000:193.834   Hardware: V1.00
+T1898 000:193.859   S/N: 801022631
+T1898 000:193.868   OEM: SEGGER
+T1898 000:193.877   Feature(s): FlashBP, GDB
+T1898 000:196.680   USB speed mode: Full speed (12 MBit/s)
+T1898 000:197.275   TELNET listener socket opened on port 19021
+T1898 000:197.735   WEBSRV WEBSRV_Init(): Starting webserver thread(s)
+T1898 000:197.908   WEBSRV Webserver running on local port 19080
+T1898 000:215.709 - 56.773ms returns "O.K."
+T1898 000:215.754 JLINK_GetEmuCaps()
+T1898 000:215.761 - 0.009ms returns 0xB8EA5A33
+T1898 000:215.785 JLINK_TIF_GetAvailable(...)
+T1898 000:216.168 - 0.389ms
+T1898 000:216.184 JLINK_SetErrorOutHandler(...)
+T1898 000:216.190 - 0.008ms
+T1898 000:216.232 JLINK_ExecCommand("ProjectFile = "D:\MyWork\SourceCode\BMS\BMS_ARM_RTT\BMS_N32G455_RTT\MDK_Project\JLinkSettings.ini"", ...). 
+T1898 000:227.329   Ref file found at: C:\Keil_v5\ARM\Segger\JLinkDevices.ref
+T1898 000:227.574   XML referenced by ref file: C:\Program Files\SEGGER\JLink\JLinkDevices.xml
+T1898 000:228.557   C:\Program Files\SEGGER\JLink\JLinkDevices.xml evaluated successfully.
+T1898 000:370.439   Device "ARM7" selected.
+T1898 000:370.952 - 154.727ms returns 0x00
+T1898 000:370.976 JLINK_ExecCommand("Device = N32G455REL7", ...). 
+T1898 000:371.222   Device "ARM7" selected.
+T1898 000:371.817 - 0.852ms returns 0x00
+T1898 000:371.849 JLINK_ExecCommand("DisableConnectionTimeout", ...). 
+T1898 000:371.875 - 0.005ms returns 0x01
+T1898 000:371.887 JLINK_GetHardwareVersion()
+T1898 000:371.896 - 0.013ms returns 10000
+T1898 000:371.910 JLINK_GetDLLVersion()
+T1898 000:371.916 - 0.009ms returns 76005
+T1898 000:371.926 JLINK_GetOEMString(...)
+T1898 000:371.935 JLINK_GetFirmwareString(...)
+T1898 000:371.942 - 0.009ms
+T1898 000:371.954 JLINK_GetDLLVersion()
+T1898 000:371.960 - 0.008ms returns 76005
+T1898 000:371.968 JLINK_GetCompileDateTime()
+T1898 000:371.974 - 0.008ms
+T1898 000:371.984 JLINK_GetFirmwareString(...)
+T1898 000:372.007 - 0.025ms
+T1898 000:372.018 JLINK_GetHardwareVersion()
+T1898 000:372.037 - 0.022ms returns 10000
+T1898 000:372.061 JLINK_GetSN()
+T1898 000:372.068 - 0.009ms returns 801022631
+T1898 000:372.092 JLINK_GetOEMString(...)
+T1898 000:372.119 JLINK_TIF_Select(JLINKARM_TIF_JTAG)
+T1898 000:374.191 - 2.078ms returns 0x00
+T1898 000:374.221 JLINK_HasError()
+T1898 000:374.322 JLINK_SetSpeed(2000)
+T1898 000:374.550 - 0.248ms
+T1898 000:374.864 JLINK_HasError()
+T1898 000:374.877 JLINK_SetResetType(JLINKARM_RESET_TYPE_NORMAL)
+T1898 000:374.883 - 0.009ms returns JLINKARM_RESET_TYPE_NORMAL
+T1898 000:374.892 JLINK_Reset()
+T1898 000:376.897   Could not measure total IR len. TDO is constant high.
+T1898 000:530.466   Could not measure total IR len. TDO is constant high.
+T1898 000:531.018 - 156.132ms
+T1898 000:531.036 JLINK_GetIdData(pIdData)
+T1898 000:533.152   Could not measure total IR len. TDO is constant high.
+T1898 000:686.937   Could not measure total IR len. TDO is constant high.
+T1898 000:687.626 - 156.597ms
+T1898 000:687.644 JLINK_GetIdData(pIdData)
+T1898 000:689.776   Could not measure total IR len. TDO is constant high.
+T1898 000:843.521   Could not measure total IR len. TDO is constant high.
+T1898 000:844.069 - 156.444ms
+T1898 000:848.598 JLINK_GetFirmwareString(...)
+T1898 000:848.614 - 0.018ms
+T1898 003:742.386 JLINK_Close()
+T1898 003:768.811 - 26.455ms
+T1898 003:768.846   
+T1898 003:768.854   Closed
